@@ -73,12 +73,19 @@ Investigating the interaction between persistent memory and language-model reaso
 [05] Reproducible evaluation of intelligent systems
 ```
 
-### `07 / DEVELOPMENT ACTIVITY`
+
+## `07 / DEVELOPMENT ACTIVITY`
 
 <div align="center">
-<a href="https://github.com/001parthdev-code"><img src="https://github-readme-activity-graph.vercel.app/graph?username=001parthdev-code&amp;bg_color=0b0d12&amp;color=c5c7d4&amp;line=9697b5&amp;point=e8e8ed&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%"/></a>
-<p><sub>Live public activity · <a href="https://github.com/001parthdev-code?tab=repositories">Repository index</a></sub></p>
+
+<a href="https://github.com/001parthdev-code">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=001parthdev-code&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&area_color=30363d&hide_border=true" alt="GitHub Activity Graph"/>
+</a>
+
+<sub>Live public activity · <a href="https://github.com/001parthdev-code?tab=repositories">Repository Index</a></sub>
+
 </div>
+
 
 ### `08 / ENGINEERING PRINCIPLES`
 
