@@ -74,17 +74,23 @@ Investigating the interaction between persistent memory and language-model reaso
 ```
 
 
+
 ## `07 / DEVELOPMENT ACTIVITY`
 
 <div align="center">
 
-<a href="https://github.com/001parthdev-code">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=001parthdev-code&bg_color=0d1117&color=c9d1d9&line=8b949e&point=ffffff&area=true&area_color=30363d&hide_border=true" alt="GitHub Activity Graph"/>
-</a>
+<img src="./assets/activity.svg"
+     width="100%"
+     alt="Development Telemetry — GitHub Contributions"/>
 
-<sub>Live public activity · <a href="https://github.com/001parthdev-code?tab=repositories">Repository Index</a></sub>
+<sub>
+    30-day contribution window ·
+    Updated daily ·
+    Self-hosted visualization
+</sub>
 
 </div>
+
 
 
 ### `08 / ENGINEERING PRINCIPLES`
