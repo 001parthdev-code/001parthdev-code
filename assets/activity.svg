@@ -19,18 +19,18 @@
 <text x="53" y="157.75" fill="#777d88" font-size="11" text-anchor="end">9</text>
 <line x1="65" y1="115.0" x2="965" y2="115.0" stroke="#272b31" stroke-dasharray="3 5"/>
 <text x="53" y="119.0" fill="#777d88" font-size="11" text-anchor="end">12</text>
-<text x="80.00" y="290" fill="#9297a3" font-size="10" text-anchor="middle">05 Nov</text>
-<text x="290.00" y="290" fill="#9297a3" font-size="10" text-anchor="middle">12 Nov</text>
-<text x="500.00" y="290" fill="#9297a3" font-size="10" text-anchor="middle">19 Nov</text>
-<text x="710.00" y="290" fill="#9297a3" font-size="10" text-anchor="middle">26 Nov</text>
-<rect x="730.25" y="192.50" width="19.50" height="77.50" rx="1" fill="#717782"/>
-<rect x="760.25" y="179.58" width="19.50" height="90.42" rx="1" fill="#717782"/>
+<text x="80.00" y="290" fill="#9297a3" font-size="10" text-anchor="middle">06 Nov</text>
+<text x="290.00" y="290" fill="#9297a3" font-size="10" text-anchor="middle">13 Nov</text>
+<text x="500.00" y="290" fill="#9297a3" font-size="10" text-anchor="middle">20 Nov</text>
+<rect x="700.25" y="192.50" width="19.50" height="77.50" rx="1" fill="#717782"/>
+<text x="710.00" y="290" fill="#9297a3" font-size="10" text-anchor="middle">27 Nov</text>
+<rect x="730.25" y="179.58" width="19.50" height="90.42" rx="1" fill="#717782"/>
+<rect x="760.25" y="192.50" width="19.50" height="77.50" rx="1" fill="#717782"/>
 <rect x="790.25" y="192.50" width="19.50" height="77.50" rx="1" fill="#717782"/>
-<rect x="820.25" y="192.50" width="19.50" height="77.50" rx="1" fill="#717782"/>
-<rect x="850.25" y="153.75" width="19.50" height="116.25" rx="1" fill="#717782"/>
-<rect x="940.25" y="140.83" width="19.50" height="129.17" rx="1" fill="#d4d4d8"/>
-<text x="950.00" y="290" fill="#9297a3" font-size="10" text-anchor="middle">04 Dec</text>
+<rect x="820.25" y="153.75" width="19.50" height="116.25" rx="1" fill="#717782"/>
+<rect x="910.25" y="140.83" width="19.50" height="129.17" rx="1" fill="#d4d4d8"/>
+<text x="950.00" y="290" fill="#9297a3" font-size="10" text-anchor="middle">05 Dec</text>
 <line x1="30" y1="307" x2="970" y2="307" stroke="#30343b"/>
 <text x="30" y="325" fill="#777d88" font-size="10">SOURCE: GITHUB GRAPHQL API</text>
-<text x="970" y="325" fill="#777d88" font-size="10" text-anchor="end">WINDOW END: 2026-12-04 UTC</text>
+<text x="970" y="325" fill="#777d88" font-size="10" text-anchor="end">WINDOW END: 2026-12-05 UTC</text>
 </svg>
